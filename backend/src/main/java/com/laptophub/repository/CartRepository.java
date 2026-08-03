@@ -1,0 +1,1 @@
+package com.laptophub.repository; import com.laptophub.entity.*;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*; public interface CartRepository extends JpaRepository<CartItem,Long>{List<CartItem> findByUser(User u); Optional<CartItem> findByUserAndProduct(User u,Product p); void deleteByUserAndProduct(User u,Product p);}

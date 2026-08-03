@@ -1,0 +1,1 @@
+package com.laptophub.util; public final class SlugUtil{private SlugUtil(){} public static String slug(String value){return value==null?"":value.toLowerCase().replaceAll("[^a-z0-9]+","-").replaceAll("(^-|-$)","");}}

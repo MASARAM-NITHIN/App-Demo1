@@ -1,0 +1,1 @@
+package com.laptophub.repository; import com.laptophub.entity.*;import org.springframework.data.jpa.repository.*;import java.math.BigDecimal;import java.util.*; public interface OrderRepository extends JpaRepository<Order,Long>{List<Order> findByUser(User u); @Query("select coalesce(sum(o.totalPrice),0) from Order o") BigDecimal revenue();}

@@ -1,0 +1,1 @@
+package com.laptophub.request; import jakarta.validation.constraints.*; public record RegisterRequest(@NotBlank String firstName,@NotBlank String lastName,@Email String email,@Size(min=6) String password,@Pattern(regexp="^[0-9+ -]{7,15}$") String mobile){}

@@ -1,0 +1,1 @@
+package com.laptophub.repository; import com.laptophub.entity.*;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*; public interface WishlistRepository extends JpaRepository<WishlistItem,Long>{List<WishlistItem> findByUser(User u); void deleteByUserAndProduct(User u,Product p); boolean existsByUserAndProduct(User u,Product p);}
