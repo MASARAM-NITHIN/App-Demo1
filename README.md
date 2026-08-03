@@ -20,6 +20,12 @@ database/  MySQL schema and sample data
 postman/   API collection
 ```
 
+
+## Preview
+
+- Static visual mockup: open `docs/preview.svg` in a browser or image viewer.
+- Dependency-light HTML preview: open `frontend/preview.html` directly in a browser to see the storefront and dashboard layout before running the full React/Spring Boot stack.
+
 ## Backend Setup
 
 1. Install Java 21, Maven, and MySQL.
