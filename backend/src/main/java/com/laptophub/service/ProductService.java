@@ -1,0 +1,1 @@
+package com.laptophub.service; import com.laptophub.entity.Product;import org.springframework.data.domain.*; public interface ProductService{Page<Product> search(String q, Pageable pageable); Product get(Long id); Product save(Product product); void delete(Long id);}
